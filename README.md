@@ -25,6 +25,22 @@ pytest
 Or install [uv](https://docs.astral.sh/uv/) and use `uv sync --extra dev`,
 `uv run agent-ai-starter Ada`, and `uv run pytest`.
 
+## VS Code sandbox (Dev Container)
+
+The `.devcontainer/` configuration runs the project in an isolated Python 3.14
+container, installs the development dependencies and GitHub CLI, and recommends
+Python, Pylance, Ruff, GitHub Copilot, and Copilot Chat extensions.
+
+Requirements: Docker Desktop, VS Code, and the
+[Dev Containers extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers).
+Open the repository in VS Code and run **Dev Containers: Reopen in Container**
+from the Command Palette. On first start, VS Code downloads the container image
+and installs the project dependencies. The repository is mounted into the
+container, so edits and Git commits remain in this project folder.
+
+Sign into GitHub and Copilot from VS Code when prompted. Do not put access
+tokens in the repository or container configuration.
+
 ## GitHub setup
 
 The repository includes a CI workflow, Dependabot updates, issue templates,
